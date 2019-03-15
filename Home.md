@@ -57,7 +57,7 @@ General format of the command is:
 ```
 Rscript merge.R <query_Final_Output.txt> 
 ```
-The output will be in `MergeAttempt.txt`. For example:
+The output will be in `Merge_Attempt.txt`. For example:
 
 ```
 bash pipeline.sh sample_data/query.fasta
