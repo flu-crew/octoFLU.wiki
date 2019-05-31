@@ -1,4 +1,4 @@
-Welcome to the nn_patristic_classifier wiki!
+Welcome to the octoFLU wiki!
 
 ## Documentation
 
