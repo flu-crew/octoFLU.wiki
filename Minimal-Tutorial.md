@@ -28,5 +28,13 @@ git clone https://github.com/flu-crew/octoFLU.git
 pip install smof
 ```
 
+Within the octoFLU folder, edit the `pipeline.sh` to fill in the paths using `which` command. 
 
+```
+BLASTN=blastn
+MAKEBLASTDB=makeblastdb
+SMOF=smof
+MAFFT=mafft
+FASTTREE=FastTreeMP
+```
 
