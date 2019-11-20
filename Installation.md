@@ -1,7 +1,3 @@
-This is a step by step tutorial for running octoFLU.
-
-# Step 1: Installation of dependencies
-
 First you will need to have some kind of shell and the following programs already installed:
 
 * blastn
@@ -19,14 +15,25 @@ which pip
 which pip3
 ```
 
-Each dependency provides its own instructions across operating system.
+Each dependency provides its own instructions across operating system. 
 
 ## Downloading octoFLU
 
 ```
 git clone https://github.com/flu-crew/octoFLU.git
-pip install smof
 ```
+
+## Download smof
+
+```
+# if you have commandline python
+pip install smof
+
+# if you have anaconda python
+conda install smof
+```
+
+`smof` is a python package for providing unix-like functions to search, sample, and reformat fasta files.
 
 Within the octoFLU folder, edit the `pipeline.sh` to fill in the paths using `which` command. 
 
@@ -37,5 +44,6 @@ SMOF=smof
 MAFFT=mafft
 FASTTREE=FastTreeMP
 ```
+
 
 
