@@ -1,4 +1,9 @@
-Welcome to the octoFLU wiki!
+<p align="center">
+  <img src="https://github.com/flu-crew/octoFLU/blob/master/img/octoFLU_revised_V3-01.png">
+</p>
+
+It is recommended to start with the [Minimal Tutorial](https://github.com/flu-crew/octoFLU/wiki/Minimal-Tutorial). The minimal tutorial walks through classifying the WGS nucleotide sequences for two strains, `A/swine/Iowa/A02478541/2019` (H1N1) and `A/swine/Minnesota/A01785989/2019` (H3N2).
+
 
 ## Documentation
 
